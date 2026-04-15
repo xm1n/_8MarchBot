@@ -1,0 +1,82 @@
+<mxfile host="app.diagrams.net" modified="2026-04-15T00:00:00.000Z" agent="Codex" version="24.7.17">
+  <diagram id="networkTopology" name="Page-1">
+    <mxGraphModel dx="1361" dy="768" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="900" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="gw1" value="gw1" style="ellipse;whiteSpace=wrap;html=1;strokeWidth=2;fontSize=26;" vertex="1" parent="1">
+          <mxGeometry x="120" y="170" width="100" height="80" as="geometry"/>
+        </mxCell>
+        <mxCell id="s1" value="S" style="ellipse;whiteSpace=wrap;html=1;strokeWidth=2;fontSize=26;" vertex="1" parent="1">
+          <mxGeometry x="300" y="180" width="80" height="70" as="geometry"/>
+        </mxCell>
+        <mxCell id="if1" value="interface" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="455" y="182" width="120" height="55" as="geometry"/>
+        </mxCell>
+        <mxCell id="router" value="" style="shape=cloud;whiteSpace=wrap;html=1;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="620" y="170" width="140" height="80" as="geometry"/>
+        </mxCell>
+        <mxCell id="if2" value="interface" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="810" y="182" width="120" height="55" as="geometry"/>
+        </mxCell>
+        <mxCell id="s2" value="S" style="ellipse;whiteSpace=wrap;html=1;strokeWidth=2;fontSize=26;" vertex="1" parent="1">
+          <mxGeometry x="980" y="180" width="80" height="70" as="geometry"/>
+        </mxCell>
+        <mxCell id="gw2" value="gw2" style="ellipse;whiteSpace=wrap;html=1;strokeWidth=2;fontSize=26;" vertex="1" parent="1">
+          <mxGeometry x="1130" y="170" width="100" height="80" as="geometry"/>
+        </mxCell>
+        <mxCell id="ip1" value="192.168.0.1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=24;" vertex="1" parent="1">
+          <mxGeometry x="95" y="95" width="160" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="ip2" value="192....2" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=24;" vertex="1" parent="1">
+          <mxGeometry x="1085" y="95" width="180" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="s1n" value="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;fontSize=30;fontColor=#ff0000;" vertex="1" parent="1">
+          <mxGeometry x="322" y="260" width="40" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="s2n" value="2" style="text;html=1;strokeColor=none;fillColor=none;align=center;fontSize=30;fontColor=#ff0000;" vertex="1" parent="1">
+          <mxGeometry x="1000" y="260" width="40" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="midq" value="?" style="text;html=1;strokeColor=none;fillColor=none;align=center;fontSize=34;fontColor=#ff0000;" vertex="1" parent="1">
+          <mxGeometry x="680" y="275" width="40" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="top1" value="Seg IP?" style="text;html=1;strokeColor=none;fillColor=none;align=center;fontSize=34;fontColor=#ff0000;" vertex="1" parent="1">
+          <mxGeometry x="290" y="65" width="160" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="top2" value="while IP?" style="text;html=1;strokeColor=none;fillColor=none;align=center;fontSize=34;fontColor=#ff0000;" vertex="1" parent="1">
+          <mxGeometry x="550" y="65" width="170" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="top3" value="while IP?" style="text;html=1;strokeColor=none;fillColor=none;align=center;fontSize=34;fontColor=#ff0000;" vertex="1" parent="1">
+          <mxGeometry x="760" y="65" width="170" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="top4" value="Seg IP?" style="text;html=1;strokeColor=none;fillColor=none;align=center;fontSize=34;fontColor=#ff0000;" vertex="1" parent="1">
+          <mxGeometry x="930" y="95" width="160" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="steps" value="1. Подсеть L2&#xa;2. Интерфейс S-crypto L2 conf&#xa;3. Интерфейс S-crypto для маршрутизации&#xa;4. Белые адреса (NAT)&#xa;5. Порт (только на сервере)" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontSize=34;fontColor=#ff0000;" vertex="1" parent="1">
+          <mxGeometry x="120" y="360" width="920" height="280" as="geometry"/>
+        </mxCell>
+        <mxCell id="bigq" value="?" style="text;html=1;strokeColor=none;fillColor=none;align=center;fontSize=96;fontColor=#ff0000;" vertex="1" parent="1">
+          <mxGeometry x="920" y="360" width="90" height="130" as="geometry"/>
+        </mxCell>
+        <mxCell id="e1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;" edge="1" parent="1" source="gw1" target="s1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;" edge="1" parent="1" source="s1" target="if1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;" edge="1" parent="1" source="if1" target="router">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;" edge="1" parent="1" source="router" target="if2">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;" edge="1" parent="1" source="if2" target="s2">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;" edge="1" parent="1" source="s2" target="gw2">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
